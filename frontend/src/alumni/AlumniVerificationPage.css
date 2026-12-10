@@ -1,0 +1,246 @@
+
+.alumni-verification-page {
+  min-height: 100vh;
+  padding: 55px 20px;
+  background: #f4f7fb;
+  color: #25223f;
+}
+
+.verification-container {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 40px;
+  background: #fff;
+  border: 1px solid #e3ebf3;
+  border-radius: 24px;
+  box-shadow: 0 15px 45px rgba(36, 54, 79, 0.07);
+}
+
+.verification-heading {
+  margin-bottom: 30px;
+}
+
+.verification-label {
+  display: inline-block;
+  padding: 9px 15px;
+  border-radius: 30px;
+  background: #eaf2fb;
+  color: #356eae;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.verification-heading h1 {
+  margin: 20px 0 12px;
+  font-size: 34px;
+  font-weight: 850;
+  letter-spacing: -1px;
+}
+
+.verification-heading > p,
+.form-title p {
+  color: #77758a;
+  line-height: 1.7;
+}
+
+.verification-status {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  padding: 20px;
+  margin-bottom: 28px;
+  border-radius: 16px;
+}
+
+.verification-status h3 {
+  margin: 0 0 7px;
+  font-size: 17px;
+}
+
+.verification-status p {
+  margin: 0;
+  color: #69677b;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+.status-icon {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 13px;
+  background: #fff;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.verified {
+  background: #eaf9f1;
+}
+
+.verified .status-icon {
+  color: #15965b;
+}
+
+.pending {
+  background: #fff6e8;
+}
+
+.pending .status-icon {
+  color: #d58b20;
+}
+
+.rejected {
+  background: #fff0f0;
+}
+
+.rejected .status-icon {
+  color: #d84b55;
+}
+
+.not-submitted {
+  background: #eaf2fb;
+}
+
+.not-submitted .status-icon {
+  color: #356eae;
+}
+
+.verification-form {
+  padding-top: 5px;
+}
+
+.form-title {
+  margin-bottom: 25px;
+}
+
+.form-title h2,
+.verification-success h2,
+.verification-waiting h2 {
+  margin-bottom: 8px;
+  font-size: 21px;
+}
+
+.verification-field {
+  margin-bottom: 20px;
+}
+
+.verification-field label {
+  display: block;
+  margin-bottom: 9px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.verification-field input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #e5e2ef;
+  border-radius: 12px;
+  outline: none;
+  background: #fff;
+  color: #25223f;
+  font-size: 15px;
+  transition: 0.2s;
+  box-sizing: border-box;
+}
+
+.verification-field input:focus {
+  border-color: #356eae;
+  box-shadow: 0 0 0 4px rgba(36, 74, 120, 0.1);
+}
+
+.verification-note {
+  padding: 16px;
+  margin: 25px 0;
+  border-radius: 12px;
+  background: #f6f9fc;
+  font-size: 14px;
+}
+
+.verification-note strong {
+  color: #356eae;
+}
+
+.verification-note p {
+  margin: 7px 0 0;
+  color: #77758a;
+  line-height: 1.6;
+}
+
+.verification-submit {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 13px;
+  background: #356eae;
+  color: white;
+  font-size: 15px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.verification-submit:hover {
+  background: #244a78;
+  transform: translateY(-1px);
+}
+
+.verification-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.verification-message {
+  padding: 13px 16px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  background: #fff4e8;
+  color: #9b5a15;
+  line-height: 1.5;
+  font-size: 14px;
+}
+
+.verification-success,
+.verification-waiting {
+  padding: 25px;
+  border-radius: 15px;
+  background: #f4f7fb;
+  line-height: 1.7;
+}
+
+.verification-refresh {
+  display: block;
+  margin: 20px auto 0;
+  padding: 10px 18px;
+  border: 1px solid #e5e2ef;
+  border-radius: 30px;
+  background: white;
+  color: #356eae;
+  cursor: pointer;
+}
+
+.verification-loading {
+  padding: 25px;
+  text-align: center;
+  color: #77758a;
+}
+
+@media (max-width: 600px) {
+  .alumni-verification-page {
+    padding: 25px 12px;
+  }
+
+  .verification-container {
+    padding: 24px 18px;
+  }
+
+  .verification-heading h1 {
+    font-size: 27px;
+  }
+}

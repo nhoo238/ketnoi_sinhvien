@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="560" viewBox="0 0 760 560" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="86" y1="39" x2="681" y2="530" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EAF3FC"/>
+      <stop offset="1" stop-color="#C9DDF2"/>
+    </linearGradient>
+    <linearGradient id="card" x1="102" y1="105" x2="418" y2="367" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#F5F9FE"/>
+    </linearGradient>
+    <linearGradient id="person" x1="472" y1="219" x2="676" y2="492" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4F86C6"/>
+      <stop offset="1" stop-color="#244A78"/>
+    </linearGradient>
+  </defs>
+  <rect x="18" y="18" width="724" height="524" rx="38" fill="url(#bg)"/>
+  <circle cx="630" cy="106" r="52" fill="#FFFFFF" fill-opacity=".52"/>
+  <circle cx="104" cy="459" r="30" fill="#78A8D8" fill-opacity=".34"/>
+  <path d="M66 429C180 372 250 457 350 413c103-45 166-43 342 27v63H66v-74Z" fill="#B2CBE5" fill-opacity=".68"/>
+  <rect x="74" y="91" width="368" height="300" rx="24" fill="url(#card)" stroke="#D8E5F3" stroke-width="2"/>
+  <rect x="104" y="122" width="52" height="52" rx="16" fill="#E4EFFA"/>
+  <path d="M117 149h26m-26-10h18m-18 20h21" stroke="#3269A5" stroke-width="4" stroke-linecap="round"/>
+  <rect x="174" y="128" width="174" height="13" rx="6.5" fill="#223A59"/>
+  <rect x="174" y="151" width="116" height="9" rx="4.5" fill="#A4B5C9"/>
+  <rect x="104" y="202" width="308" height="68" rx="16" fill="#F2F7FC"/>
+  <circle cx="139" cy="236" r="18" fill="#D9E8F7"/>
+  <path d="M132 236h14m-7-7v14" stroke="#3269A5" stroke-width="3" stroke-linecap="round"/>
+  <rect x="172" y="221" width="151" height="10" rx="5" fill="#526A86"/>
+  <rect x="172" y="241" width="100" height="8" rx="4" fill="#B3C1D2"/>
+  <rect x="104" y="288" width="308" height="68" rx="16" fill="#F2F7FC"/>
+  <circle cx="139" cy="322" r="18" fill="#E5F0FB"/>
+  <path d="M132 322h14m-7-7v14" stroke="#3269A5" stroke-width="3" stroke-linecap="round"/>
+  <rect x="172" y="307" width="175" height="10" rx="5" fill="#526A86"/>
+  <rect x="172" y="327" width="120" height="8" rx="4" fill="#B3C1D2"/>
+  <path d="M472 466c9-74 35-118 91-118s82 44 91 118" fill="url(#person)"/>
+  <path d="M521 359c-8-10-12-24-12-42 0-35 22-60 54-60s54 25 54 60c0 18-4 32-12 42l-12 24h-60l-12-24Z" fill="#F1C9A8"/>
+  <path d="M505 318c-8-48 18-81 58-81 39 0 60 28 54 75-7-15-16-25-31-31-22 14-50 17-80 13l-1 24Z" fill="#253850"/>
+  <path d="M536 367c12 16 24 24 39 24s28-8 40-24" stroke="#D9E8F7" stroke-width="8" stroke-linecap="round"/>
+  <rect x="449" y="118" width="231" height="76" rx="19" fill="#FFFFFF" stroke="#D8E5F3" stroke-width="2"/>
+  <circle cx="485" cy="156" r="19" fill="#E5F0FB"/>
+  <path d="m477 156 6 6 11-13" stroke="#3471B5" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="518" y="142" width="127" height="10" rx="5" fill="#304B6B"/>
+  <rect x="518" y="161" width="91" height="8" rx="4" fill="#A4B5C9"/>
+</svg>

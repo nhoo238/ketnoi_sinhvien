@@ -1,0 +1,35 @@
+# Thu muc thu vien va build
+node_modules/
+dist/
+build/
+
+# File bien moi truong (chua mat khau, API key)
+.env
+.env.local
+.env.*.local
+
+# File he thong va log
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+
+# File rac Windows/WSL va file nhap
+*:Zone.Identifier
+*.save
+
+# Thu muc file upload cua nguoi dung
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# File rac Windows/WSL va file nhap
+*:Zone.Identifier
+*.save
+
+# Thu muc file upload cua nguoi dung
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+frontend/src/assets/homepage-career-video.mp4
+
+frontend/src/assets/homepage-career-video.mp4
